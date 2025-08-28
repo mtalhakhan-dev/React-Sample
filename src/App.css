@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(45, 45, 45);
+}
+.Navbar {
+    display: flex;
+    height: 100px;
+    background-color: rgb(37, 35, 35);
+    align-items: center;
+    padding-left: 70px;
+}
+.image {
+    height: 60px;
+    margin-left: 20px;
+}
+
+.logoTitle {
+    font-size: 32px;
+    margin-left: 10px;
+    color: rgb(88, 205, 255);
+}
+
+.main {
+    padding: 20px;
+    padding-left: 100px;
+    color:white;
+}
+
+.main-Title {
+    width:fit-content;
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: all 0.5s ease;
+}
+
+.main-Title:hover {
+    text-shadow: 0 0 10px rgb(175, 175, 175);
+    font-size: 42px;
+}
+
+.mainList {
+    padding-left: 40px;
+}
+
+.mainList li::marker {
+    color: rgb(0, 221, 255);
+    font-size: 30px;
+}
+
+.mainList li {
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
